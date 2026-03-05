@@ -1,0 +1,9 @@
+node_modules/
+uploads/logos/*
+uploads/images/*
+uploads/footerlogo/*
+!uploads/logos/.gitkeep
+!uploads/images/.gitkeep
+!uploads/footerlogo/.gitkeep
+.env
+*.log
